@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Uriel
 
-<!--
-**peterteranb/peterteranb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Systems Engineering student at Universidad Privada Boliviana (UPB), in Santa Cruz, Bolivia. I work on applied AI: retrieval-augmented generation (RAG) and computer vision.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ZURI AI](https://github.com/ZURI-AI-UPB/zuri-ai-showcase)**: academic assistant that answers from course material, adapted from GENIE.AI. Our paper was accepted at IEEE EDUNINE 2027.
+- **[Coded aperture temporal imaging](https://github.com/MultiMod-Lab/Coded_aperture_temporal-Imaging)**: recovers 20 video frames from a single simulated image, with PyTorch.
+- **[Revista de Tae](https://revista.delamanodetae.workers.dev)**: online catalog and inventory panel in use by my family's business. TypeScript, Astro and Cloudflare. The code is private.
+- **[UPBuy](https://github.com/peterteranb/upbuy)**: marketplace for UPB students, built with Django by a team where I was Scrum Master.
+
+## Currently learning
+
+SQL and databases, and writing more code without AI assistance.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/peter-uriel-ter%C3%A1n-bedregal-92506435b/)
